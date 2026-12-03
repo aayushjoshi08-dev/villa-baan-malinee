@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mobile preview · Luxury Villa, Hua Hin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#0b0b0b;color:#f0ece5;font-family:Jost,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px;min-height:100vh}
+.cap{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#d6c093}
+.phone{position:relative;width:402px;height:min(860px,calc(100vh - 110px));padding:12px;border-radius:54px;background:#1b1b1b;box-shadow:0 0 0 1px #2c2c2c,0 40px 90px rgba(0,0,0,.6)}
+.phone::before{content:"";position:absolute;top:22px;left:50%;transform:translateX(-50%);width:110px;height:30px;border-radius:20px;background:#000;z-index:2}
+iframe{width:100%;height:100%;border:0;border-radius:42px;background:#000;display:block}
+.links{display:flex;gap:18px;font-size:13px}
+.links a{color:#f0ece5;opacity:.75;text-decoration:none;border-bottom:1px solid rgba(240,236,229,.3);padding-bottom:2px}
+.links a:hover{opacity:1}
+/* On an actual phone, just show the page itself */
+@media (max-width:600px){body{padding:0;gap:0}.cap,.links,.phone::before{display:none}.phone{width:100%;height:100vh;height:100dvh;padding:0;border-radius:0;box-shadow:none;background:none}iframe{border-radius:0}}
+</style>
+</head>
+<body>
+<p class="cap">Mobile view · 390 × 844</p>
+<div class="phone"><iframe src="./" title="Mobile view of the villa landing page"></iframe></div>
+<p class="links"><a href="./">Open desktop view</a></p>
+</body>
+</html>
